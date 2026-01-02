@@ -1,0 +1,7 @@
+{
+  "name": "AgroForecast Pro",
+  "description": "A professional agricultural weather forecasting platform with 15-day projections, soil metrics, and AI-driven agronomic advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
